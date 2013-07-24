@@ -20,7 +20,9 @@ QextSerialPort project:
 https://code.google.com/p/qextserialport/
 The _QextSerialPort project_ must be located on the same directory level as the "rpi2iec" project.
 
-Then starting the PC host application you should see something like this. Look at the log window to see the status of progress. The Arduino will echo back its PIN configuration once connected to the host. When connection is established the host sends the device number and IEC configuration to the Arduino. To change PIN or Device configuration, the Arduino must be reset. This can be done with the Reset Arduino button in the host application.
+Then launching the PC host application (either from inside Qt creator or on the command line) you should see something like this. Be aware that application deployment/distribution for a different machine that has not Qt preinstalled on a Windows box is somewhat trickier than on Linux (both static builds and dynamic builds). This I believe is a sad Qt issue.
+For details on what's going on for the moment, look at the log window to see the status of progress. Messages may not always be so descriptive, but they should give some hint. You can also save a log for later view as either HTML or plain text format.
+Notice here that the Arduino will echo back its PIN configuration, once connected to the host. When connection is established the host sends the device number and IEC configuration to the Arduino. To change PIN or Device configuration, the Arduino must be reset. This can be done with the Reset Arduino button in the host application.
 ![The PC host application ready for action.](http://wadefalk.se/lars/image_share/pchost_qt_application.jpg)
 
 ### Preparing and using the Raspberry PI as a media host
