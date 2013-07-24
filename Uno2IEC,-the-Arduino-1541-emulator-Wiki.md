@@ -3,7 +3,7 @@ The uno2iec project is a 1541 IEC interface emulator using the Arduino Uno as th
 CBM-->Arduino-->Raspberry Pi setup.
 The Uno2IEC is **not** a true emulator in the sense emulating the CPU (6510), RAM, ROM and other peripheral circuits in the 1541. It _only acts_ on direct signals on the IEC hardware interface and simulates the protocol between the CBM and a real 1541.
 
-The Uno2IEC has a Qt-based host side application that manages all the mounting and file handling of the D64, T64 and M2I images towards the arduino. The application also provides configuration (arduino pin configuration, com port, baudrate, image location etc.), persistency and logging feature for the Arduino.
+The Uno2IEC has a Qt-based host side application that manages all the mounting and file handling of the D64, T64 and M2I images towards the Arduino. The host application also provides configuration (Arduino IEC pin configuration, com port, baudrate, image location etc.), persistency and logging feature for the Arduino.
 
 Any harddisk, USB stick, SD card memory or network share can be used as file serving to the CBM. This means, you can even let the CBM stream its data directly from a network share or server in your local area network! It still thinks it is talking to a regular Commodore 1541 diskdrive.
 
