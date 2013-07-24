@@ -56,4 +56,4 @@ In the picture below the cable is connected the blue pin is the ground.
 TODO
 
 The LED matrix indicating Arduino is waiting for host to connect with an 'R' as in Reset:
-![The LED matrix indicating Arduino is waiting.](http://wadefalk.se/lars/image_share/led_wiating.jpg)
+![The LED matrix indicating Arduino is waiting.](http://wadefalk.se/lars/image_share/led_waiting.jpg)
