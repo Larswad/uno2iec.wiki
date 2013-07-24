@@ -15,21 +15,20 @@ Open the PC/Raspberry project (.pro) file in Qt creator and build either as rele
 For windows, move back to the projects page and untick the "Shadow build" option. This puts object and executable
 files in release and debug folders under the source folder.
 
-
 REQUIRES: (external dependencies):
 QextSerialPort project:
 https://code.google.com/p/qextserialport/
 
-The QextSerialPort project should be located on the same directory level as the "rpi2iec" project.
+The _QextSerialPort project_ should be located on the same directory level as the "rpi2iec" project.
 
 ### Building and flashing the Arduino code.
-Open up the main sketch file in the rpi2iec/uno2iec folder in the project. Make an neccessary changes in the global_defines.h header (if there are any changes needed). Connect the arduino with the USB cable (make sure not other application is using / accessing the USB comport, like the rpi2iec application itself). The just hit the compile/program button. The code should compile and the binary should be properly flashed.
-Everything is OK if the Arduino 'L' LED is flashing quite rapidly with short intervals (this means it is ready to connect to the host over the USB serial interface).
+Open up the main sketch file (uno2iec.ino) in the rpi2iec/uno2iec folder in the project. Make any optional changes in the "**global_defines.h**" header (if there would be any changes needed). Connect the arduino with the USB cable (make sure no other application is using / accessing the USB comport, like for instance the rpi2iec application itself ;-) ). Then just go ahead and hit the compile/program button. The code should then compile and the binary should be properly flashed to the Arduino.
+Everything is working OK if the Arduino 'L' LED starts flashing quite rapidly with short intervals (this means it is ready and waiting to connect to the host over the USB serial interface).
 
 _External dependencies:_ _none_
 _Optional dependencies:_ Max7219 driver library for LED 8x8 matrix (modified by Lars Wadefalk into C++ class with support for progress bar indication, font display and scroller).
 Lars Wadefalk's Github project: https://github.com/Larswad/arduino_max7219.git
-To make use of the MAX7219 LED matrix features, enable the global define USE_LED_DISPLAY in the global_defines.h header.
+To make use of the MAX7219 LED matrix features, the global define USE_LED_DISPLAY in the global_defines.h header must be enabled.
 
 ### Constructing the IEC Cable between the Arduino and PC Host
 Connect _at least_ ATN, CLOCK, DATA and GND pin to the IEC bus on the CBM. The Reset and SRQIN (latter one is unused on the C64) are optional to wire. I used an old floppy ribbon cable and stripped off unneeded wires. The I used breadboard jumper cables to fit the ardunio. Sadly enough I used the wrong gender on the breadboard wires so I made a little ugly solution with soldering some breakaway headers where I could connect the jumper wires.
