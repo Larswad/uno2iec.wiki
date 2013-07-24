@@ -1,7 +1,7 @@
 ### Welcome to the uno2iec wiki!
 The uno2iec project is a 1541 IEC interface emulator using the Arduino Uno as the direct IEC interfacing link between the CBM (C64, C128, PET, Plus4) and a regular PC. The PC may be a Windows, Linux or MAC host machine. Even the Raspberry PI can be used as the host machine, in fact the project was developed with the
 CBM-->Arduino-->Raspberry Pi setup.
-The Uno2IEC is **not** a true emulator in the sense emulating the CPU (6510), RAM, ROM and other peripheral circuits in the 1541. It _only acts_ on direct signals on the IEC hardware interface.
+The Uno2IEC is **not** a true emulator in the sense emulating the CPU (6510), RAM, ROM and other peripheral circuits in the 1541. It _only acts_ on direct signals on the IEC hardware interface and simulates the protocol between the CBM and a real 1541.
 
 The Uno2IEC has a Qt-based host side application that manages all the mounting and file handling of the D64, T64 and M2I images towards the arduino. The application also provides configuration (arduino pin configuration, com port, baudrate, image location etc.), persistency and logging feature for the Arduino.
 
