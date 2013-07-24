@@ -20,13 +20,13 @@ QextSerialPort project:
 https://code.google.com/p/qextserialport/
 The _QextSerialPort project_ must be located on the same directory level as the "rpi2iec" project.
 
-Then launching the PC host application (either from inside Qt creator or on the command line) you should see something like this. Be aware that application deployment/distribution for a different machine that has not Qt preinstalled on a Windows box is somewhat trickier than on Linux (both static builds and dynamic builds). This I believe is a sad Qt issue.
-#### The Log Window:
-For details on what's going on for the moment, look at the log window to see the status of progress. Messages may not always be so descriptive, but they should give some hint. You can also save a log for later view as either HTML or plain text format.
+Then launching the PC host application (either from inside Qt creator or on the command line) you should see something like this. Be aware that application deployment/distribution for a different machine that has not Qt preinstalled on a Windows box is somewhat trickier than on Linux (both static builds and dynamic builds). This, I believe is a sad Qt issue that deployment is difficult and poorly documented.
+##### The Log Window
+For details on what's going on for the moment, both between the CBM <--> Arduino and between Arduino <-->  host take a look at the log window. Messages may not always be so descriptive, but they should give some hint. Each message is divided into four columns; first comes a timestamp, a _facility_ stating the part of the software reporting the message (if the Arduino is reporting the facility is prepended with an 'R:'), a severity level (Success, Information, Warning or Error) and the specific message itself. Notice that you can save a log for later view as either HTML or plain text format. Logs can be paused and later resumed, data arriving while being paused is lost. There is a filter feature planned for implementation.
+
 Notice here that the Arduino will echo back its PIN configuration, once connected to the host. When connection is established the host sends the device number and IEC configuration to the Arduino. To change PIN or Device configuration, the Arduino must be reset. This can be done with the Reset Arduino button in the host application.
 
 ![The PC host application ready for action.](http://wadefalk.se/lars/image_share/pchost_qt_application.jpg)
-
 
 ### Preparing and using the Raspberry PI as a media host
 TODO
