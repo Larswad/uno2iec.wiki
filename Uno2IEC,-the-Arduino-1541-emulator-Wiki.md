@@ -23,6 +23,9 @@ The _QextSerialPort project_ must be located on the same directory level as the 
 Then starting the PC host application you should see something like this. Look at the log window to see the status of progress. The Arduino will echo back its PIN configuration once connected to the host.
 ![The PC host application ready for action.](http://wadefalk.se/lars/image_share/pchost_qt_application.jpg)
 
+### Preparing and using the Raspberry PI as a media host
+TODO
+
 ### Building and flashing the Arduino code.
 Open up the main sketch file (uno2iec.ino) in the rpi2iec/uno2iec folder in the project. Make any optional changes in the "**global_defines.h**" header (if there would be any changes needed). Connect the arduino with the USB cable (make sure no other application is using / accessing the USB comport, like for instance the rpi2iec application itself ;-) ). Then just go ahead and hit the compile/program button. The code should then compile and the binary should be properly flashed to the Arduino.
 Everything is working OK if the Arduino 'L' LED starts flashing quite rapidly with short intervals (this means it is ready and waiting to connect to the host over the USB serial interface).
@@ -33,9 +36,6 @@ Lars Wadefalk's Github project: https://github.com/Larswad/arduino_max7219.git
 To make use of the MAX7219 LED matrix features, the global define USE_LED_DISPLAY in the global_defines.h header must be enabled.
 The Arduino IDE with the project opened, ready to build and deploy the sketch:
 ![The Arduino IDE.](http://wadefalk.se/lars/image_share/arduino_ide_screenshot.jpg)
-
-### Preparing and using the Raspberry PI as a media host
-TODO
 
 ### Constructing the IEC Cable between the Arduino and PC Host
 Connect _at least_ ATN, CLOCK, DATA and GND pin to the IEC bus on the CBM. The Reset and SRQIN (latter one is unused on the C64) are optional to wire. I used an old floppy ribbon cable and stripped off unneeded wires. The I used breadboard jumper cables to fit the ardunio. Sadly enough I used the wrong gender on the breadboard wires so I made a little ugly solution with soldering some breakaway headers where I could connect the jumper wires.
