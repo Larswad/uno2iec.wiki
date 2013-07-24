@@ -36,7 +36,7 @@ _External dependencies:_ _none_
 _Optional dependencies:_ Max7219 driver library for LED 8x8 matrix (modified by Lars Wadefalk into C++ class with support for progress bar indication, font display and scroller).
 Lars Wadefalk's Github project: https://github.com/Larswad/arduino_max7219.git
 To make use of the MAX7219 LED matrix features, the global define USE_LED_DISPLAY in the global_defines.h header must be enabled.
-The Arduino IDE with the project opened, ready to build and deploy the sketch:
+The Arduino IDE with the project opened, here ready to build and deploy the uno2iec sketch:
 ![The Arduino IDE.](http://wadefalk.se/lars/image_share/arduino_ide_screenshot.jpg)
 
 ### Constructing the IEC Cable between the Arduino and PC Host
