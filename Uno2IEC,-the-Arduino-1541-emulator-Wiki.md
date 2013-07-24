@@ -34,6 +34,8 @@ To make use of the MAX7219 LED matrix features, the global define USE_LED_DISPLA
 The Arduino IDE with the project opened, ready to build and deploy the sketch:
 ![The Arduino IDE.](http://wadefalk.se/lars/image_share/arduino_ide_screenshot.jpg)
 
+### Preparing and using the Raspberry PI as a media host
+TODO
 
 ### Constructing the IEC Cable between the Arduino and PC Host
 Connect _at least_ ATN, CLOCK, DATA and GND pin to the IEC bus on the CBM. The Reset and SRQIN (latter one is unused on the C64) are optional to wire. I used an old floppy ribbon cable and stripped off unneeded wires. The I used breadboard jumper cables to fit the ardunio. Sadly enough I used the wrong gender on the breadboard wires so I made a little ugly solution with soldering some breakaway headers where I could connect the jumper wires.
