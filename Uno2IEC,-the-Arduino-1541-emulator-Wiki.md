@@ -51,3 +51,9 @@ The flash space used for the moment of writing is between 30-40 % on the Uno. An
 
 In the picture below the cable is connected the blue pin is the ground.
 ![The arduino IEC cable connected. Blue is GND.](http://wadefalk.se/lars/image_share/arduino_connected.jpg)
+
+### Connecting the MAX 7219 LED matrix
+TODO
+
+The LED matrix indicating Arduino is waiting for host to connect with an 'R' as in Reset:
+![The LED matrix indicating Arduino is waiting.](http://wadefalk.se/lars/image_share/led_wiating.jpg)
