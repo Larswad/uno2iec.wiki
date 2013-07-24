@@ -18,8 +18,10 @@ files in release and debug folders under the source folder.
 REQUIRES: (external dependencies):
 QextSerialPort project:
 https://code.google.com/p/qextserialport/
+The _QextSerialPort project_ must be located on the same directory level as the "rpi2iec" project.
 
-The _QextSerialPort project_ should be located on the same directory level as the "rpi2iec" project.
+Then starting the PC host application you should see something like this. Look at the log window to see the status of progress. The Arduino will echo back its PIN configuration once connected to the host.
+![The PC host application ready for action.](http://wadefalk.se/lars/image_share/pchost_qt_application.jpg)
 
 ### Building and flashing the Arduino code.
 Open up the main sketch file (uno2iec.ino) in the rpi2iec/uno2iec folder in the project. Make any optional changes in the "**global_defines.h**" header (if there would be any changes needed). Connect the arduino with the USB cable (make sure no other application is using / accessing the USB comport, like for instance the rpi2iec application itself ;-) ). Then just go ahead and hit the compile/program button. The code should then compile and the binary should be properly flashed to the Arduino.
