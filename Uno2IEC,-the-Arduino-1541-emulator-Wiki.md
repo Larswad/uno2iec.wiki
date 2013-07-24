@@ -42,6 +42,8 @@ The Arduino IDE with the project opened, here ready to build and deploy the uno2
 ### Constructing the IEC Cable between the Arduino and PC Host
 Connect _at least_ ATN, CLOCK, DATA and GND pin to the IEC bus on the CBM. The Reset and SRQIN (latter one is unused on the C64) are optional to wire. I used an old floppy ribbon cable and stripped off unneeded wires. The I used breadboard jumper cables to fit the ardunio. Sadly enough I used the wrong gender on the breadboard wires so I made a little ugly solution with soldering some breakaway headers where I could connect the jumper wires.
 
+**Note:** You can use whatever pins you want on the Arduino side. But gpio pin 13 is occupied by the 'L' LED on the Arduino (at least on the UNO). The sketch uses this pin for life sign indication when the Arduino is powered on and waiting for connection. If pin 13 absolutely must be used, then comment out the code for handling the flashing of the ledPort in the uno2iec.ino sketch.
+
 ![The arduino IEC cable. Blue is GND.](http://wadefalk.se/lars/image_share/the_cable.jpg)
 
 In the picture below the cable is connected the blue pin is the ground.
