@@ -1,11 +1,11 @@
 ### Welcome to the uno2iec wiki!
 The uno2iec project is a 1541 IEC interface emulator using the Arduino Uno as the direct IEC interfacing link between the CBM (C64, C128, PET, Plus4) and a regular PC. The PC may be a Windows, Linux or MAC host machine. Even the Raspberry PI can be used as the host machine, in fact the project was developed with the
 CBM-->Arduino-->Raspberry Pi setup.
-The Uno2IEC is **not** a true emulator in the sense emulating the CPU (6510), RAM, ROM and other peripheral circuits in the 1541. It _only acts_ on direct signals on the IEC hardware interface and simulates the protocol between the CBM and a real 1541.
+The Uno2IEC is **not** a true emulator in the sense emulating the CPU (6502), RAM, ROM, drive mechanics and other peripheral circuits in the 1541. It _only acts_ on direct signals on the IEC hardware interface and simulates the protocol between the CBM and a the one used by a real 1541.
 
-The Uno2IEC has a Qt-based host side application that manages all the mounting and file handling of the D64, T64 and M2I images towards the Arduino. The host application also provides configuration (Arduino IEC pin configuration, com port, baudrate, image location etc.), persistency and logging feature for the Arduino.
+The Uno2IEC has a Qt-based host side application that manages all the mounting and file handling of the D64, T64 and M2I images towards the Arduino (It also supports .PRG and .P00/.R00/.S00 files directly placed on the PC file system including directory handling). The host application also provides configuration of the hardware setup(Arduino IEC pin configuration, COM-port, baudrate, disk image location, filters etc.), persistency and status logging feature for the Arduino.
 
-Any harddisk, USB stick, SD card memory or network share can be used as file serving to the CBM. This means, you can even let the CBM stream its data directly from a network share or server in your local area network! It still thinks it is talking to a regular Commodore 1541 diskdrive.
+Any harddisk, USB stick, SD card memory or network share can be used as a file serving device to the CBM. This means, you can even let the CBM stream its data directly from a network share or server in your local area network, wired or wireless! The Commodore computer still only behaves as it would talking to a regular Commodore 1541 diskdrive.
 
 To get started on the software side, first build the Qt project on the desired platform. Then build and deploy the arduino project using the latest arduino
 suite to the arduino target.
