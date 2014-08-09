@@ -8,6 +8,7 @@
 * Arduino Eleven (clone)
 * Arduino Duemilanove 
 * Arduino Leonardo
+* Arduino Micro
 
 ## Non working (yet)
 * Arduino Due (Probably just a matter of voltage conversion)
