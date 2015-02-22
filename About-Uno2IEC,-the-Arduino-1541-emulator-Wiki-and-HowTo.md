@@ -26,7 +26,7 @@ For details on what's going on for the moment, both between the CBM <--> Arduino
 
 Notice here that the Arduino will echo back its PIN configuration, once connected to the host. When connection is established the host sends the device number and IEC configuration to the Arduino. To change PIN or Device configuration, the Arduino must be reset. This can be done with the Reset Arduino button in the host application.
 
-![The PC host application ready for action.](http://wadefalk.se/lars/image_share/pchost_qt_application.jpg)
+![The PC host application ready for action.](http://wadefalk.se/lars/image_share/pchost_qt_application.png)
 
 ### Preparing and using the Raspberry PI as a media host
 TODO
