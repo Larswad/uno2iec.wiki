@@ -15,10 +15,12 @@ Open the PC/Raspberry project (.pro) file in Qt creator and build either as rele
 For windows, move back to the projects page and untick the "Shadow build" option. This puts object and executable
 files in release and debug folders under the source folder.
 
-REQUIRES: (external dependencies):
+<s>REQUIRES: (external dependencies):
 QextSerialPort project:
 https://code.google.com/p/qextserialport/
 The _QextSerialPort project_ must be located on the same directory level as the "rpi2iec" project.
+</s>
+Note: Now uses Qt's QSerialPort since Qt5.1.
 
 Then launching the PC host application (either from inside Qt creator or on the command line) you should see something like this. Be aware that application deployment/distribution for a different machine that has not Qt preinstalled on a Windows box is somewhat trickier than on Linux (both static builds and dynamic builds). This, I believe is a sad Qt issue that deployment is difficult and poorly documented.
 ##### The Event Log Window
